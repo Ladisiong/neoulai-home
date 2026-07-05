@@ -1,0 +1,15 @@
+{
+  "name": "너울 NEOUL — AI 수능·내신 학습 관리",
+  "short_name": "너울",
+  "description": "인강을 '남는 공부'로. 5회독 자동 복습 AI 학습 매니지먼트.",
+  "start_url": "https://neoul-beta.vercel.app/",
+  "scope": "https://neoul-beta.vercel.app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A3D62",
+  "theme_color": "#0A3D62",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
